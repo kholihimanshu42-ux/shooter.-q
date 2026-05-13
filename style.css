@@ -1,0 +1,62 @@
+body{
+  margin:0;
+  background:#111;
+  color:white;
+  text-align:center;
+  font-family:Arial;
+}
+
+h1{
+  margin:10px;
+}
+
+#gameArea{
+  position:relative;
+  width:100%;
+  height:70vh;
+  background:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop');
+  background-size:cover;
+  overflow:hidden;
+  border-top:3px solid lime;
+  border-bottom:3px solid lime;
+}
+
+#player{
+  position:absolute;
+  width:60px;
+  height:60px;
+  background:cyan;
+  bottom:10px;
+  left:45%;
+  border-radius:10px;
+}
+
+.enemy{
+  position:absolute;
+  width:50px;
+  height:50px;
+  background:red;
+  top:0;
+  border-radius:50%;
+}
+
+.bullet{
+  position:absolute;
+  width:8px;
+  height:20px;
+  background:yellow;
+  border-radius:10px;
+}
+
+.controls{
+  margin-top:20px;
+}
+
+button{
+  padding:15px 20px;
+  margin:10px;
+  font-size:20px;
+  border:none;
+  border-radius:10px;
+  background:lime;
+}
